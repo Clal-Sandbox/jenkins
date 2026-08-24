@@ -289,7 +289,7 @@ THE SOFTWARE.
                   <!-- detached after 1.493 -->
                   <groupId>org.jenkins-ci.plugins</groupId>
                   <artifactId>mailer</artifactId>
-                  <version>463.vedf8358e006b_</version>
+                  <version>534.v1b_36f5864073</version>
                   <type>hpi</type>
                 </artifactItem>
                 <artifactItem>
